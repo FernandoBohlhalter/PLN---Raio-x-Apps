@@ -1,0 +1,8 @@
+# Dados coletados e caches (não publicar o dataset bruto)
+data/
+chroma_raio_x/
+*.parquet
+*.jsonl
+.ipynb_checkpoints/
+__pycache__/
+.env
